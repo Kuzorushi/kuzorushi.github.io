@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hồ cá</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;font-family:system-ui,"Segoe UI",Roboto,sans-serif}
+.tank{position:relative;width:100%;height:100%;background:linear-gradient(#6fd0ff 0%,#1f8fd0 45%,#0a3d66 100%)}
+.sand{position:absolute;left:0;right:0;bottom:0;height:9%;background:linear-gradient(#e8d08a,#c9a95a)}
+.sprite{position:absolute;left:-340px;will-change:transform}
+@keyframes swim{from{transform:translateX(0)}to{transform:translateX(calc(100vw + 380px))}}
+@keyframes bob{from{margin-top:-14px}to{margin-top:14px}}
+.diver{width:230px}
+#d1{top:10%;animation:swim 30s linear infinite,bob 4s ease-in-out infinite alternate}
+#d2{top:32%;animation:swim 24s linear -9s infinite,bob 3.4s ease-in-out infinite alternate}
+#d3{top:55%;animation:swim 36s linear -17s infinite,bob 4.6s ease-in-out infinite alternate}
+#gold{top:42%;animation:swim 20s linear -3s infinite,bob 2.4s ease-in-out infinite alternate}
+#faint{top:68%;animation:swim 42s linear -20s infinite,bob 5s ease-in-out infinite alternate}
+#shark{top:20%;width:210px;cursor:pointer;animation:swim 14s linear -5s infinite,bob 3s ease-in-out infinite alternate}
+#shark.fast{animation-duration:4s,3s}
+#turtle{bottom:7%;width:150px;animation:swim 55s linear -25s infinite}
+.bubble{position:absolute;bottom:-20px;border-radius:50%;background:rgba(255,255,255,.25);border:1.5px solid rgba(255,255,255,.7);animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-110vh)}}
+.back{position:absolute;left:12px;top:12px;z-index:5;background:rgba(255,255,255,.8);color:#073049;padding:8px 14px;border-radius:12px;text-decoration:none;font-size:14px}
+.hint{position:absolute;right:12px;top:12px;z-index:5;background:rgba(0,0,0,.35);color:#fff;padding:8px 14px;border-radius:12px;font-size:13px}
+@media (prefers-reduced-motion:reduce){.sprite{animation-play-state:paused}}
+</style>
+</head>
+<body>
+<div class="tank" id="tank">
+  <a class="back" href="../index.html">← Trang chủ</a>
+  <div class="hint">Bấm vào cá mập nhé 🦈</div>
+  <img id="d1" class="sprite diver" src="img/diver1.png" alt="Thợ lặn 1">
+  <img id="d2" class="sprite diver" src="img/diver2.png" alt="Thợ lặn 2">
+  <img id="d3" class="sprite diver" src="img/diver3.png" alt="Thợ lặn 3">
+  <img id="gold" class="sprite" src="img/goldFishSchool.png" alt="Đàn cá vàng">
+  <img id="faint" class="sprite" src="img/faintSchool.png" alt="Đàn cá nhỏ">
+  <img id="shark" class="sprite" src="img/shark.png" alt="Cá mập">
+  <img id="turtle" class="sprite" src="img/turtle.png" alt="Rùa biển">
+  <div class="sand"></div>
+</div>
+<script>
+const tank=document.getElementById('tank');
+function bubble(){
+  const b=document.createElement('div'),s=4+Math.random()*12;
+  b.className='bubble';b.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;animation-duration:${6+Math.random()*6}s`;
+  tank.appendChild(b);setTimeout(()=>b.remove(),13000);
+}
+setInterval(bubble,500);
+const shark=document.getElementById('shark');
+shark.addEventListener('click',()=>{shark.classList.add('fast');setTimeout(()=>shark.classList.remove('fast'),3000)});
+</script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV cá nhân</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Roboto,sans-serif;background:#e9edf1;color:#222;line-height:1.55}
+.cv{display:flex;max-width:1000px;min-height:100vh;margin:0 auto;background:#fff;box-shadow:0 0 30px rgba(0,0,0,.15)}
+.left{width:40%;background:#2f3640;color:#f1f2f6;padding:32px 28px}
+.right{width:60%;padding:32px 36px}
+.avatar{width:150px;height:150px;border-radius:50%;margin:0 auto 24px;background:#57606f;display:flex;align-items:center;justify-content:center;font-size:64px;border:4px solid #fff;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.left h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;border-bottom:2px solid #8395a7;padding-bottom:6px;margin:26px 0 12px}
+.left p,.left li{font-size:14px;margin:6px 0}
+.left ul{list-style:none;padding:0;margin:0}
+.bar{height:7px;background:#57606f;border-radius:4px;margin:4px 0 10px;overflow:hidden}
+.bar i{display:block;height:100%;background:#1dd1a1}
+.right h1{margin:0;font-size:34px;color:#2f3640}
+.role{font-size:18px;color:#57606f;margin:4px 0 24px;padding-bottom:16px;border-bottom:3px solid #1dd1a1}
+.right h2{font-size:18px;color:#2f3640;text-transform:uppercase;letter-spacing:1px;margin:26px 0 10px}
+.item{margin-bottom:14px}
+.item b{display:block}
+.item small{color:#777}
+@media (max-width:700px){.cv{flex-direction:column}.left,.right{width:100%}}
+.back{position:fixed;right:12px;top:12px;background:#1dd1a1;color:#fff;padding:8px 14px;border-radius:12px;text-decoration:none;font-size:14px}
+@media print{.back{display:none}body{background:#fff}.cv{box-shadow:none}}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← Trang chủ</a>
+<div class="cv">
+  <aside class="left">
+    <div class="avatar">👤</div>
+    <!-- Thay emoji bằng ảnh thật: <img src="avatar.jpg" alt="Ảnh đại diện"> -->
+    <h2>Thông tin cá nhân</h2>
+    <ul>
+      <li>🎂 Ngày sinh: 01/01/2005</li>
+      <li>⚧ Giới tính: Nam</li>
+      <li>📍 Địa chỉ: TP. Hồ Chí Minh</li>
+      <li>📞 Điện thoại: 0123 456 789</li>
+      <li>✉️ Email: tenban@gmail.com</li>
+    </ul>
+    <h2>Kỹ năng</h2>
+    <p>HTML</p><div class="bar"><i style="width:85%"></i></div>
+    <p>CSS</p><div class="bar"><i style="width:80%"></i></div>
+    <p>JavaScript</p><div class="bar"><i style="width:60%"></i></div>
+    <p>Photoshop</p><div class="bar"><i style="width:50%"></i></div>
+    <h2>Sở thích</h2>
+    <ul><li>🎮 Chơi game</li><li>🎧 Nghe nhạc</li><li>📚 Đọc sách công nghệ</li><li>🏸 Cầu lông</li></ul>
+    <h2>Người tham chiếu</h2>
+    <p><b>Thầy/Cô Nguyễn Văn A</b><br>Chức vụ: Giảng viên<br>Liên hệ: 0900 000 001</p>
+    <p><b>Thầy/Cô Trần Thị B</b><br>Chức vụ: Giảng viên<br>Liên hệ: 0900 000 002</p>
+  </aside>
+  <main class="right">
+    <h1>Nguyễn Văn Tên</h1>
+    <div class="role">Sinh viên Công nghệ thông tin · Lập trình viên Web (Front-end)</div>
+    <h2>Chứng chỉ</h2>
+    <div class="item"><b>Chứng chỉ Tin học quốc tế IC3</b><small>2024</small></div>
+    <div class="item"><b>Tiếng Anh TOEIC 600</b><small>2025</small></div>
+    <div class="item"><b>Khóa học HTML/CSS cơ bản</b><small>2025 · Online</small></div>
+    <h2>Kinh nghiệm làm việc</h2>
+    <div class="item"><b>Thực tập sinh Front-end – Công ty ABC</b><small>06/2026 – 08/2026</small>
+      <div>Xây dựng giao diện landing page responsive bằng HTML, CSS, JavaScript; phối hợp thiết kế để chuyển bản mockup thành trang web hoàn chỉnh.</div></div>
+    <div class="item"><b>Dự án cá nhân – Hồ cá và trang web động</b><small>2026</small>
+      <div>Thiết kế hồ cá hoạt hình bằng CSS animation và trang cá tương tác bằng Canvas.</div></div>
+    <div class="item"><b>Cộng tác viên thiết kế – CLB Tin học trường</b><small>2025 – nay</small>
+      <div>Thiết kế poster, banner sự kiện bằng Photoshop.</div></div>
+  </main>
+</div>
+</body>
+</html>
